@@ -2,6 +2,8 @@
 
 Sources worth returning to. Prefer primary ones. Add a line on why each earns its place.
 
+Books to work through: [reading list](reading-list.md).
+
 ## Concurrency
 - Goetz et al., *Java Concurrency in Practice* (book). Foundations; predates newer Java features.
 - [JSR-133 FAQ](https://www.cs.umd.edu/~pugh/java/memoryModel/jsr-133-faq.html): the Java Memory Model in plain terms.

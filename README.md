@@ -31,3 +31,5 @@ Reference and working experiments on low-level software and architecture, with a
 ## Index
 
 Add a line here for each finished note or decision.
+
+- [Finance: algorithms and patterns by use case](notes/finance-algorithms-and-patterns.md) (survey, untested)
